@@ -125,6 +125,7 @@ ARP (Address Resolution Protocol) is used to map the IP Address with the corresp
 ![image](https://github.com/giridharan-6701/IP_Lab_Assignment_2/assets/94190302/73cf0e47-99cb-44aa-b753-817a2a2a7e5c)
 > To find the arp entries for a particular interface we can use -a flag along with the IP address
 > arp -a 224.0.0.18
+> arp -a -N 0x7[Interface Name]
 
 
 ### How do delete an arp entry? 
@@ -147,6 +148,13 @@ To add an entry in arpcache we can use -s flag along with ip address and the ass
 > -i eth0 specifies the interface in which the incoming traffic need to be captured.
 > host bbc.com specifies the domain name.
 ![image](https://github.com/giridharan-6701/IP_Lab_Assignment_2/assets/94190302/9dc10573-167c-418a-b28e-a7b49de91c77)
+
+
+> sudo tcpdump -i <interface> -n -vvv 'dst port 53'
+>-i <interface>: Specifies the network interface on which to capture traffic. Replace <interface> with the actual interface you want to monitor (e.g., eth0, enp0s1).
+> -n: Displays IP addresses instead of resolving them to hostnames. This makes the output more readable, especially when capturing DNS traffic.
+> -vvv: Increases the verbosity level, providing more detailed information about the captured packets.
+> dst port 53': Captures packets with a destination port of 53. Port 53 is the standard port for DNS (Domain Name System) traffic, so this filters the capture to DNS-related traffic.
 
 ### b. Using tcpdump, get the information about the general incoming network traffic with ip address on specific interface.
 

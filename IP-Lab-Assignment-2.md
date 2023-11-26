@@ -38,6 +38,8 @@ TRACERT Command displays the path that data packets hops from different networks
 ### Type tracert -d google.com
 ![image](https://github.com/giridharan-6701/IP_Lab_Assignment_2/assets/94190302/9beb91e2-e587-4a02-a09a-9630e3384a8d)
 
+The Flag -d Denotes that, Don't Attempt to Resolve Domain Names for the IP Addresses, It Only Shows the IP Address. 
+
 ### How many hops is your machine away from google.com?
 From the Above Diagram, Data packet makes 10 hops to reach the destination host(www.google.com)
 
@@ -73,6 +75,43 @@ To find out the mail exchanger for the domain google.com we can use the followin
 To Find the name server for amrita.edu we can use nslookup command with the following flag nslookup -type=NS amrita.edu NS abbreviates for Name Server.
 
 ![image](https://github.com/giridharan-6701/IP_Lab_Assignment_2/assets/94190302/291f1302-88e4-4061-8da6-b4448ad98ac2)
+
+Types of Servers Available in the nslookup:
+A (Address) Record:
+Command: nslookup -type=A
+Description: Retrieves the IPv4 address associated with a domain.
+
+AAAA (IPv6 Address) Record:
+Command: nslookup -type=AAAA
+Description: Retrieves the IPv6 address associated with a domain.
+
+CNAME (Canonical Name) Record:
+Command: nslookup -type=CNAME
+Description: Retrieves the canonical name (alias) associated with a domain.
+
+MX (Mail Exchange) Record:
+Command: nslookup -type=MX
+Description: Retrieves the mail servers responsible for receiving email on behalf of the domain.
+
+NS (Name Server) Record:
+Command: nslookup -type=NS
+Description: Retrieves the authoritative DNS servers for the domain.
+
+PTR (Pointer) Record:
+Command: nslookup -type=PTR
+Description: Performs a reverse DNS lookup, mapping an IP address to a domain name.
+
+SOA (Start of Authority) Record:
+Command: nslookup -type=SOA
+Description: Retrieves information about the domain's authoritative DNS server, including the primary DNS domain administrator's email address, the domain's serial number, and timers for refreshing the record.
+
+TXT (Text) Record:
+Command: nslookup -type=TXT
+Description: Retrieves the text information associated with a domain, often used for additional information or as part of domain verification for services like SPF (Sender Policy Framework).
+
+ANY (Any) Record:
+Command: nslookup -type=ANY
+Description: Retrieves all available records for a domain.
 
 ## What is ARP and RARP? Answer the following questions below: 
 ARP (Address Resolution Protocol) is used to map the IP Address with the corresponding MAC address. In the Other hand RARP (Reverse Address Resolution Protocol) is used to map MAC Address with the Corresponding IP Address.
